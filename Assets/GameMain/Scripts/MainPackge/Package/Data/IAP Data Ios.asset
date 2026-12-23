@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7c817b1f97860c448f90e74e8c74c6f, type: 3}
+  m_Name: IAP Data Ios
+  m_EditorClassIdentifier: 
+  iAPData:
+    iAPItems:
+    - name: 1000COINREMOVEADS
+      bundleId: 'com.ttstudio.pinstorylove.10000coinremoveads '
+      valueCurrency: 1000
+      valueUsd: 4.9
+      typeIAPItem: USD

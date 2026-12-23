@@ -1,0 +1,645 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b8acc5155cdc1e40a50df7034d7b87f, type: 3}
+  m_Name: TimeLevelData
+  m_EditorClassIdentifier: 
+  levelTime:
+  - timeMin: 540
+    timeMax: 600
+    idClock: 0
+    levelHard: 0
+    difficulty: easy
+  - timeMin: 540
+    timeMax: 600
+    idClock: 0
+    levelHard: 0
+    difficulty: easy
+  - timeMin: 300
+    timeMax: 400
+    idClock: 0
+    levelHard: 0
+    difficulty: easy
+  - timeMin: 300
+    timeMax: 400
+    idClock: 0
+    levelHard: 0
+    difficulty: easy
+  - timeMin: 300
+    timeMax: 400
+    idClock: 0
+    levelHard: 0
+    difficulty: easy
+  - timeMin: 180
+    timeMax: 220
+    idClock: 0
+    levelHard: 0
+    difficulty: easy
+  - timeMin: 180
+    timeMax: 230
+    idClock: 0
+    levelHard: 0
+    difficulty: easy
+  - timeMin: 180
+    timeMax: 230
+    idClock: 0
+    levelHard: 0
+    difficulty: easy
+  - timeMin: 180
+    timeMax: 230
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 90
+    timeMax: 120
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 90
+    timeMax: 120
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 90
+    timeMax: 120
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 90
+    timeMax: 120
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 90
+    timeMax: 130
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 90
+    timeMax: 150
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 90
+    timeMax: 150
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 160
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 160
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 160
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 160
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 160
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 100
+    timeMax: 150
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 160
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 160
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 1
+    difficulty: hard
+  - timeMin: 120
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: normal
+  - timeMin: 120
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 120
+    timeMax: 150
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 150
+    timeMax: 180
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 
+  - timeMin: 0
+    timeMax: 0
+    idClock: 0
+    levelHard: 0
+    difficulty: 

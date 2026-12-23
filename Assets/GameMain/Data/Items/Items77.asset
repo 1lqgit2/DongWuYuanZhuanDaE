@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4a14e4a9fcdc754eba6b3b7fc4d53de, type: 3}
+  m_Name: Items77
+  m_EditorClassIdentifier: 
+  items:
+  - itemGameObjects: {fileID: 3754253130539821268, guid: 1a90a4c0ff16b58498f870335bf22fd9, type: 3}
+    itemIcon: {fileID: 21300000, guid: 0ab8dc698001c1042aa8599863e96b3a, type: 3}
+    itemName: Woodpecker
+  - itemGameObjects: {fileID: 7804724638876668257, guid: ab2e3ed6895b37747aee3c51e7cdf060, type: 3}
+    itemIcon: {fileID: 21300000, guid: e58b370fe295f8543aeb830263a19895, type: 3}
+    itemName: Pronghorn
+  - itemGameObjects: {fileID: 6023641002695932292, guid: e47ecc4c5d28d304493a7e27e19fed5f, type: 3}
+    itemIcon: {fileID: 21300000, guid: 687e620ff18e4fc4fb0144f342278189, type: 3}
+    itemName: Camel
+  - itemGameObjects: {fileID: 3455581561221174946, guid: 87a6ca0117f7a894eb5ae86d399e467f, type: 3}
+    itemIcon: {fileID: 21300000, guid: 6b1dbfd9dd9cb814a9e4a11a969cd963, type: 3}
+    itemName: Capybara
+  - itemGameObjects: {fileID: 3933107729897578710, guid: 7d2c4c27ae9029e4e9a3c734251e21c6, type: 3}
+    itemIcon: {fileID: 21300000, guid: 35ff9a0b27de6184fabfe55e8cc65816, type: 3}
+    itemName: Gazelle
+  - itemGameObjects: {fileID: 5855879204228939240, guid: c8b99996e60eebd4fa0dbadbb23a4ede, type: 3}
+    itemIcon: {fileID: 21300000, guid: db2fabe2f9b525148ac53b21f7307bfb, type: 3}
+    itemName: Ferret
+  - itemGameObjects: {fileID: 5102127230710015396, guid: bcc6da36de0e955448226b291f800e28, type: 3}
+    itemIcon: {fileID: 21300000, guid: 88bf881bf420c87488e6e3d5aa8d35a4, type: 3}
+    itemName: Fox
+  - itemGameObjects: {fileID: 8236150477600379627, guid: 9d4188d739e9e14428a40c7d7479cc64, type: 3}
+    itemIcon: {fileID: 21300000, guid: a380c970aac3ff24f89a3e8535cb874f, type: 3}
+    itemName: FrillNeckedLizard
+  - itemGameObjects: {fileID: 8070463249814174311, guid: 76ca9712ec3d08d44b2828aea1cce5f0, type: 3}
+    itemIcon: {fileID: 21300000, guid: a380c970aac3ff24f89a3e8535cb874f, type: 3}
+    itemName: FrillNeckedLizard

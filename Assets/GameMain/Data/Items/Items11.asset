@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4a14e4a9fcdc754eba6b3b7fc4d53de, type: 3}
+  m_Name: Items11
+  m_EditorClassIdentifier: 
+  items:
+  - itemGameObjects: {fileID: 7094540866542273444, guid: 3ca48b69b8a511649a05182002cf39af, type: 3}
+    itemIcon: {fileID: 21300000, guid: b3c474100fa849c40a354f78194c5dc9, type: 3}
+  - itemGameObjects: {fileID: 2166468485144726246, guid: ec03bb23f545ef94fb0f5d6e6893550d, type: 3}
+    itemIcon: {fileID: 21300000, guid: 6b5491673a9b90d4f83de06648924987, type: 3}
+  - itemGameObjects: {fileID: 5778037295998107940, guid: af659f0856470584683c8d9fea5b5795, type: 3}
+    itemIcon: {fileID: 21300000, guid: 8472186cfa01e9a469a3d5df1430aff2, type: 3}
+  - itemGameObjects: {fileID: 4410178567115932474, guid: a971cd997b195f2428d6535096f24818, type: 3}
+    itemIcon: {fileID: 21300000, guid: 88bf881bf420c87488e6e3d5aa8d35a4, type: 3}
+  - itemGameObjects: {fileID: 3455581561221174946, guid: 87a6ca0117f7a894eb5ae86d399e467f, type: 3}
+    itemIcon: {fileID: 21300000, guid: 89473c47084de82479aa008f8e201577, type: 3}
+  - itemGameObjects: {fileID: 1833131514395969960, guid: 91c415c45eb945e4594a77b6e395d9d6, type: 3}
+    itemIcon: {fileID: 21300000, guid: 56adaa5d0bb8c6c4f8359b02ab750034, type: 3}
+  - itemGameObjects: {fileID: 3817376353637115563, guid: 1b6e89645b008174a9e183e6abff676b, type: 3}
+    itemIcon: {fileID: 21300000, guid: 56adaa5d0bb8c6c4f8359b02ab750034, type: 3}
+  - itemGameObjects: {fileID: 8122113707331425082, guid: 4a89f6b2907a8fb4aaa141dbe370d367, type: 3}
+    itemIcon: {fileID: 21300000, guid: 56adaa5d0bb8c6c4f8359b02ab750034, type: 3}
+  - itemGameObjects: {fileID: 1850369749705259961, guid: 579d6335eaeb0914b97bc18014b8a80e, type: 3}
+    itemIcon: {fileID: 21300000, guid: 56adaa5d0bb8c6c4f8359b02ab750034, type: 3}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4a14e4a9fcdc754eba6b3b7fc4d53de, type: 3}
+  m_Name: Items16
+  m_EditorClassIdentifier: 
+  items:
+  - itemGameObjects: {fileID: 2210391657444298182, guid: 0c6b13ffe9eba7b44a076fc346293dc6, type: 3}
+    itemIcon: {fileID: 21300000, guid: 6fcbc63ccd357124b811eb89dd39bf5a, type: 3}
+  - itemGameObjects: {fileID: 1892358444577990953, guid: d9769b8007c705a43b258ad05b99710b, type: 3}
+    itemIcon: {fileID: 21300000, guid: f2f6600cc5aed1042ba5c902c08eec5d, type: 3}
+  - itemGameObjects: {fileID: 7799291764509943708, guid: b47a55688bba8b148a3bbe4ba11fef0b, type: 3}
+    itemIcon: {fileID: 21300000, guid: 62989f33ed11e9e4f9b0d55128b22d82, type: 3}
+  - itemGameObjects: {fileID: 7633697733462737150, guid: 26cea287195c2dc4dab50732afb9134c, type: 3}
+    itemIcon: {fileID: 21300000, guid: 2ad2d4dbf1858a5498c8e04b4b94d545, type: 3}
+  - itemGameObjects: {fileID: 5715446300598488692, guid: 365223154f6a8c94695ad1b329e94c12, type: 3}
+    itemIcon: {fileID: 21300000, guid: d44d5348512936642b960ea25221b1fd, type: 3}
+  - itemGameObjects: {fileID: 5270666601839463004, guid: 0809b1f5be2a20d498182a59b6b575c8, type: 3}
+    itemIcon: {fileID: 21300000, guid: 9b20014e86bba35479b4605a8ac61c5f, type: 3}
+  - itemGameObjects: {fileID: 2489507199243240792, guid: 66e5df0a1f6dc7f4ba25fde1555e4202, type: 3}
+    itemIcon: {fileID: 21300000, guid: d9f139311afd7e84f95004bcceaf2f70, type: 3}
+  - itemGameObjects: {fileID: 1813461723053450189, guid: 33475da7c956c5d4fa68f8420dd12010, type: 3}
+    itemIcon: {fileID: 21300000, guid: e1d59ebd1745f6b478a2296ac63b8030, type: 3}
+  - itemGameObjects: {fileID: 112834880889418517, guid: 4930d531302a3b64bad9356f352dbaa7, type: 3}
+    itemIcon: {fileID: 21300000, guid: e1d59ebd1745f6b478a2296ac63b8030, type: 3}
+  - itemGameObjects: {fileID: 8475834779003069976, guid: 6b927ab4709ba8a49885848dc5ee0f0d, type: 3}
+    itemIcon: {fileID: 21300000, guid: e1d59ebd1745f6b478a2296ac63b8030, type: 3}
+  - itemGameObjects: {fileID: 3754253130539821268, guid: 1a90a4c0ff16b58498f870335bf22fd9, type: 3}
+    itemIcon: {fileID: 21300000, guid: e1d59ebd1745f6b478a2296ac63b8030, type: 3}

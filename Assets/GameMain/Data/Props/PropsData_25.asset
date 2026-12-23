@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 251aacc943f52224b87d750dfd8e87da, type: 3}
+  m_Name: PropsData_25
+  m_EditorClassIdentifier: 
+  props:
+  - propsGameObjects: {fileID: 1698767542777932, guid: f8c62216c036d7549914ae5e4e461349, type: 3}
+  - propsGameObjects: {fileID: 1306622896594650, guid: b393a417382090449a50203733de0903, type: 3}
+  - propsGameObjects: {fileID: 1201366438415626, guid: e3686270790307144b942711b2e0790e, type: 3}
+  - propsGameObjects: {fileID: 1404893374648544, guid: 1e8088059e63ceb42a628128d285819e, type: 3}
+  - propsGameObjects: {fileID: 1120617552823074, guid: 4ce94982f85e2454182448c81e6fd4b7, type: 3}

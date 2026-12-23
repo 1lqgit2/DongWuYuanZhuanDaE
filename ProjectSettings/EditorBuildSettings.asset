@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/GameMain/Scenes/InitScene.unity
+    guid: 7d35cea6bb98aea40b17ab5534803c4e
+  - enabled: 1
+    path: Assets/GameMain/Scenes/MainMenu.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level1.unity
+    guid: c815f2059e574ed41962b99a7acb7f53
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level2.unity
+    guid: 63d7ca181b2af7a47a8a1e8ee5179209
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level3.unity
+    guid: a36a5c15928201f4894a490208be5178
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level4.unity
+    guid: 59ce9104c569c41458394ee076bd9036
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level5.unity
+    guid: bfadce264d2ca964091d48e18fc9d4e1
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level6.unity
+    guid: 63cb4bb59d488d64194795b137c7ed2a
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level7.unity
+    guid: 51f1a70aed4d92b419dc46007051fc69
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level8.unity
+    guid: 08a48ca2cb3d9974b834fa26c4dee3de
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level9.unity
+    guid: 23d9700fb0668474dbc6279bafe57f24
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level10.unity
+    guid: a2ba3bb7207f45f49aefb6875108f9e4
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level11.unity
+    guid: 31f65230626d8ac42bd6f2f11765b5d2
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level12.unity
+    guid: 45448728e6df82d4490e9e5cb764804e
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level13.unity
+    guid: af5fc2ebd91970141a55061f928c646b
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level14.unity
+    guid: 686c67d0fa64bb04d97d0516c4c40c4d
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level15.unity
+    guid: 5b7724540ccc1f14a81eb380ac47840e
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level16.unity
+    guid: 9cff619cdc0672f4fa66159e668985d2
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level17.unity
+    guid: c9b0afbdcb644e4439b9bec5475dc4c6
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level18.unity
+    guid: 7201aa9d11dea38448ba6105bcd0c23e
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level19.unity
+    guid: 4b21c484fb1f39644b927c484065b546
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level20.unity
+    guid: 1f2c2345d25514245a89674978a43b74
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level21.unity
+    guid: 5b2c138f3fc652740830dd3ce4b3f3bf
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level22.unity
+    guid: 763f08da97c207e4a97d707567b9fd5c
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level23.unity
+    guid: dd6756c7c2b5b1a4391281fcf14bff7e
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level24.unity
+    guid: 4cf404b498af68c43bfd0910f03a1bc9
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level25.unity
+    guid: 913a5e06b74de4947877063fc5e874a4
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level26.unity
+    guid: 66f6008020279884281095084a985ed9
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level27.unity
+    guid: 40ec697eba2694d4e909f6b701d03504
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level28.unity
+    guid: e424dd167bcd27345942e8386e358fce
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level29.unity
+    guid: 75e802a3bc095664f8954aea4825b13e
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level30.unity
+    guid: 5413232f9793be148b253eed7791c98d
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level31.unity
+    guid: 6c6a8da3bb4450f47bb373fae7c5abfa
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level32.unity
+    guid: 2ce0fda97966e984991a7f9dda35c614
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level33.unity
+    guid: ed5be5087cae5e546a36f0666dfb1dd3
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level34.unity
+    guid: e7457ab62dde3514cbd837157d5b22dc
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level35.unity
+    guid: e917bce9d674cbe46b1723ca4debe77f
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level36.unity
+    guid: d54abcbcceb1bef4296ee2e104f71566
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level37.unity
+    guid: 62177181376932c4bb2dd78725e33a70
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level38.unity
+    guid: f0d0f703fe4fc1640b780b85c857d17a
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level39.unity
+    guid: 6df277258a60c534baba0a2593aeb6be
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level40.unity
+    guid: e3a081a329b13484fbd485eef6db3a54
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level41.unity
+    guid: 260b231483e753141b007d3bf283feac
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level42.unity
+    guid: e62968f3156ad574a869a96279ae7acf
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level43.unity
+    guid: 78974cb28fd48914892bf903a0a03ad7
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level44.unity
+    guid: 66de752728378f744826889775dc6b0e
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level45.unity
+    guid: 3a5cd92745acf1d428166d89ac62fa47
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level46.unity
+    guid: 5310683d475adca44855cebc0d0b9a31
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level47.unity
+    guid: 2d121eecd4426934aaf5a0e3529063a5
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level48.unity
+    guid: eb1a65f21ab267e4b9dfde5b22bc952f
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level49.unity
+    guid: d593d7ddbde367c4ba055bc55d557a15
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level50.unity
+    guid: 221df2ea9485f0346be2be6c4842d0ad
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level51.unity
+    guid: a22fbb086676e4c44b193fab70fb7875
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level52.unity
+    guid: 581b84c1f010f9b45beb5d0dd7be95e9
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level53.unity
+    guid: e5d9f438989630241be704de9b3aa270
+  - enabled: 1
+    path: Assets/GameMain/Scenes/Level54.unity
+    guid: e3035dd4418b129488ac2ab86de2c917
+  m_configObjects: {}

@@ -1,0 +1,200 @@
+﻿using System;
+using UnityEngine;
+using DG.Tweening;
+using TandTBrothers.Utils;
+public class SoundManager : SingletonMono<SoundManager>
+{
+    public AudioSource activeEffectLoop;
+    public AudioSource activeEffect;
+    public AudioSource activeBGM;
+
+    protected override void Awake()
+    {
+        base.Awake();
+        CheckSound();
+        CheckMusic();
+       
+    }
+
+    public void CheckSound()
+    {
+        if (Data.IsSoundOn)
+        {
+            OnAllSound();
+        }
+        else
+        {
+            OffAllSound();
+        }
+    }
+
+    public void CheckMusic()
+    {
+        if (Data.IsMusicOn)
+        {
+            OnAllMusic();
+        }
+        else
+        {
+            OffAllMusic();
+        }
+    }
+
+
+    private void Start()
+    {
+        activeBGM.volume = Data.VolumeMusic;
+        activeEffect.volume = Data.VolumeEffect;
+    }
+
+    /// <summary>
+    /// Repeat sound effect - Play
+    /// </summary>
+    public void PlayEffectLoop(string soundName)
+    {
+        activeEffectLoop.loop = true;
+        activeEffectLoop.clip = Resources.Load(string.Format("{0}{1}", Data.path_sound, soundName)) as AudioClip;
+        activeEffectLoop.Play();
+    }
+
+    /// <summary>
+    /// Repeat sound effect - Stop
+    /// </summary>
+    public void StopEffectLoop()
+    {
+        if (activeEffectLoop == null) return;
+        activeEffectLoop.Stop();
+    }
+
+
+    /// <summary>
+    /// Sound effect - Play
+    /// </summary>
+    public void PlayEffect(string effect)
+    {
+        activeEffect.loop = false;
+        activeEffect.playOnAwake = false;
+        AudioClip clip = Resources.Load(string.Format("{0}{1}", Data.path_sound, effect)) as AudioClip;
+        activeEffect.PlayOneShot(clip);
+    }
+
+
+    public void PlayEffectClip(AudioClip audio)
+    {
+        activeEffect.loop = false;
+        activeEffect.playOnAwake = false;      
+        activeEffect.PlayOneShot(audio);
+    }
+
+
+    /// <summary>
+    /// Sound BGM - Play
+    /// </summary>
+    public void PlayBGM(string music, bool isLoop = true)
+    {
+        if (activeBGM.clip)
+        {
+            if (activeBGM.clip.name == music) return;
+
+            DOTween.To(() => activeBGM.volume, x => activeBGM.volume = x, 0f, 0.1f).SetEase(Ease.Linear).OnComplete(
+                () =>
+                {
+                    activeBGM.Stop();
+                    activeBGM.clip = null;
+                    PlayBGM(music, isLoop);
+                }).SetUpdate(true);
+        }
+        else
+        {
+            activeBGM.loop = isLoop;
+            if (Data.IsMusicOn) {
+                activeBGM.volume = 1f;
+            }
+            activeBGM.clip = Resources.Load(string.Format("{0}{1}", Data.path_sound, music)) as AudioClip;
+            activeBGM.Play();
+        }
+    }
+
+    /// <summary>
+    /// Sound BGM - Pause
+    /// </summary>
+    public void PauseBGM()
+    {
+        if (activeBGM.clip == null) return;
+
+        DOTween.To(() => activeBGM.volume, x => activeBGM.volume = x, 0f, 0.1f).SetEase(Ease.Linear)
+            .SetUpdate(true);
+        activeBGM.Pause();
+    }
+
+
+    /// <summary>
+    /// Sound BGM - Resume
+    /// </summary>
+    public void ResumeBGM()
+    {
+        if (activeBGM.clip == null) return;
+
+        activeBGM.Play();
+        DOTween.To(() => activeBGM.volume, x => activeBGM.volume = x, 1f, 0.1f).SetEase(Ease.Linear)
+            .SetUpdate(true);
+    }
+
+
+    /// <summary>
+    /// Sound BGM - Stop
+    /// </summary>
+    public void StopBGM()
+    {
+        if (activeBGM.clip == null) return;
+
+        DOTween.To(() => activeBGM.volume, x => activeBGM.volume = x, 0f, 0.1f).SetEase(Ease.Linear).OnComplete(
+            () =>
+            {
+                activeBGM.Stop();
+                //Destroy(activeBGM.gameObject);
+                //activeBGM = null;
+                activeBGM.clip = null;
+            }).SetUpdate(true);
+    }
+
+    /// <summary>
+    /// BGMVolume Control
+    /// </summary>
+    public void SetBgmVolume()
+    {
+        activeBGM.volume = Data.VolumeMusic;
+    }
+
+    /// <summary>
+    /// EffectVolume Control
+    /// </summary>
+    public void SetEffectVolume()
+    {
+        activeEffect.volume = Data.VolumeEffect;
+    }
+
+    private void OffAllSound()
+    {
+        activeEffectLoop.volume = 0;
+        activeEffect.volume = 0;
+
+    }
+
+    private void OnAllSound()
+    {
+        activeEffectLoop.volume = 1;
+        activeEffect.volume = 1;
+
+    }
+
+    private void OnAllMusic()
+    {
+        activeBGM.volume = 1;
+    }
+
+    private void OffAllMusic()
+    {
+        activeBGM.volume = 0;
+    }
+}

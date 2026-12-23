@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3bda91c37d2d774ba72c4bce0d81cac, type: 3}
+  m_Name: PeopleData
+  m_EditorClassIdentifier: 
+  peopleDatas:
+  - people: {fileID: 2227205918585544830, guid: 11d2964dda74b6747a962c4ef0cf0a3b, type: 3}
+  - people: {fileID: 4795281343435811502, guid: 1599f10d1a362804e817df9066b37ec6, type: 3}
+  - people: {fileID: 6423526527673055059, guid: 9e9fe418c4240eb47a8d53b4f02f5224, type: 3}

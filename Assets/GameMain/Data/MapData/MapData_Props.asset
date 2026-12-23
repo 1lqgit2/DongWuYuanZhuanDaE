@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91f00cc6ba2352b48a7778e445ba63e2, type: 3}
+  m_Name: MapData_Props
+  m_EditorClassIdentifier: 
+  itemsInMaps:
+  - id: 0
+    numerCount: 3
+    idType: 0
+  - id: 1
+    numerCount: 3
+    idType: 2
+  - id: 2
+    numerCount: 3
+    idType: 0
+  - id: 3
+    numerCount: 3
+    idType: 2
+  - id: 4
+    numerCount: 3
+    idType: 2
+  itemsSpawnMaps:
+  - id: 0
+  - id: 1
+  - id: 2
+  - id: 3
+  - id: 4

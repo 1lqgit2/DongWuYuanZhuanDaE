@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da114b5e4e9be8a45b9d841b122828f0, type: 3}
+  m_Name: ItemsSpecial
+  m_EditorClassIdentifier: 
+  itemCollect:
+  - itemsIcon: {fileID: 21300000, guid: c3a4f02340cc72a4f93c76246836b8ab, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 8472186cfa01e9a469a3d5df1430aff2, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: b3c474100fa849c40a354f78194c5dc9, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 89473c47084de82479aa008f8e201577, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 88bf881bf420c87488e6e3d5aa8d35a4, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 564cd5e30c59c6c409f3cb840dc4836a, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 6b5491673a9b90d4f83de06648924987, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 471abb6b74671d04c97a063240cc36e9, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 097dc517826fa524d81454c1ff2bde3b, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 86a84f637c4a183439a9f83ce4379758, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 56adaa5d0bb8c6c4f8359b02ab750034, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 85521240f86e49b4b8bc6138ff4cb850, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 984da8c5cdb76324fa788a8c3292aef5, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: e1d59ebd1745f6b478a2296ac63b8030, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 269f039cd6db04f40869c74a8361e969, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: d9f139311afd7e84f95004bcceaf2f70, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: d5190e5ae9b2be048a33acebd28585fc, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 0c9e28500bc37194b8842d49ebfebdd4, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 62989f33ed11e9e4f9b0d55128b22d82, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 4efc2b92811069641b6059e73dcd985d, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 76d5122123e42c241915ca58fc9e9ff4, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: a380c970aac3ff24f89a3e8535cb874f, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: d36211b7985412a47b905abe34c0730b, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 2ad2d4dbf1858a5498c8e04b4b94d545, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: cd3001c2061616047a2a62fd19c2910b, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: b73db154de9888e4db6ffed587fffc8d, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: aa72aa980b50b1446914d2ed264e77fe, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: fbd6621186619834ea5abac8c9c3786d, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: ca27ed5f03e093c4d86719e075b0b02a, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 28a9e156c19e5e3439e2ac811763efe8, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: c6c3fb9ce157cee419db1e10fa47eec1, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 7846705e9605793468baca3b12d81ddf, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: a8064d24fea65a049a1b021614dcd64c, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 308664ee2192fc34fa115a3559e5f081, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 22b8c1fc5685fd74d82e905cb7078616, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: ab40aa67524a9b44f9d397acd3799186, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: b11acdc7c770e3745a0ad1eeb2d5859a, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: d5030553734c91f4a89fc40b5d988c88, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: a85e67e060c9eb24e883be8e5fb6c8f3, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 570ce16c244eaec4591123954c39ecb7, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 091e059b87ba6f5468d8e15c5ad494ee, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 2f5cdfc62f313f14781fdaa4dd169412, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 2507fc7bb489c8e4e88b19e5ba37aa15, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 9e7dc69fadddacc4199d6c664fed4c3e, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 80ba6561b7681aa41996abf20d92b549, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: a3c9b6c969642aa49b5d757dac99ee8b, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: df1da5c6fad50eb4996d388eac9b505c, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 6456934864550a7489614cb37a1650f5, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 61d4685da5ff8304eaf54531d9531d08, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 5266d6d001240af48adaf2fd18bec7fb, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: a326973904d75a744940bbc079ea2de1, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 875754fbe7b2c97429b1177bc686346a, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: 003c7a900527cbc47b32bcb2ab2020e0, type: 3}
+  - itemsIcon: {fileID: 21300000, guid: eb4ebcc4f0bec6449a4249e35891bb4c, type: 3}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}
+  - itemsIcon: {fileID: 0}

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4a14e4a9fcdc754eba6b3b7fc4d53de, type: 3}
+  m_Name: Items54
+  m_EditorClassIdentifier: 
+  items:
+  - itemGameObjects: {fileID: 6206534486863613095, guid: 0810d01d5afa26b40be84acb5059bdfa, type: 3}
+    itemIcon: {fileID: 21300000, guid: eb4ebcc4f0bec6449a4249e35891bb4c, type: 3}
+  - itemGameObjects: {fileID: 2489507199243240792, guid: 66e5df0a1f6dc7f4ba25fde1555e4202, type: 3}
+    itemIcon: {fileID: 21300000, guid: d9f139311afd7e84f95004bcceaf2f70, type: 3}
+  - itemGameObjects: {fileID: 1813461723053450189, guid: 33475da7c956c5d4fa68f8420dd12010, type: 3}
+    itemIcon: {fileID: 21300000, guid: e1d59ebd1745f6b478a2296ac63b8030, type: 3}
+  - itemGameObjects: {fileID: 8087595281947627710, guid: 2919823573da8eb40ad50e584e2b9650, type: 3}
+    itemIcon: {fileID: 21300000, guid: a8064d24fea65a049a1b021614dcd64c, type: 3}
+  - itemGameObjects: {fileID: 2185017430314230001, guid: bb06aab991b29ca4d88f4e45d941f7e0, type: 3}
+    itemIcon: {fileID: 21300000, guid: ab40aa67524a9b44f9d397acd3799186, type: 3}
+  - itemGameObjects: {fileID: 1833131514395969960, guid: 91c415c45eb945e4594a77b6e395d9d6, type: 3}
+    itemIcon: {fileID: 21300000, guid: 56adaa5d0bb8c6c4f8359b02ab750034, type: 3}
+  - itemGameObjects: {fileID: 8995384296209042162, guid: 3c7297ec5703066469b68e6fba40df14, type: 3}
+    itemIcon: {fileID: 21300000, guid: 80ba6561b7681aa41996abf20d92b549, type: 3}
+  - itemGameObjects: {fileID: 525249142035777208, guid: 178c3c0b5c1264047b62d331ec1e5a81, type: 3}
+    itemIcon: {fileID: 21300000, guid: a380c970aac3ff24f89a3e8535cb874f, type: 3}
+  - itemGameObjects: {fileID: 724447730964832002, guid: 641493dee74fdb84c992d3ceec2ce22f, type: 3}
+    itemIcon: {fileID: 21300000, guid: 0c9e28500bc37194b8842d49ebfebdd4, type: 3}

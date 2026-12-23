@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e8c0d574c45b2e43923b71d5468b93f, type: 3}
+  m_Name: ZooValueData
+  m_EditorClassIdentifier: 
+  zooValues:
+  - zooName: 动物任务
+    maxZoo: 9
+    newMisson: {fileID: 21300000, guid: 912eb85b629d8a64e8d4fa1963831cdf, type: 3}
+  - zooName: 动物任务
+    maxZoo: 10
+    newMisson: {fileID: 21300000, guid: 5b53c9a4195a57f4a9dd3d275182c3df, type: 3}
+  - zooName: 动物任务
+    maxZoo: 14
+    newMisson: {fileID: 21300000, guid: 92d7409eade15ad4ead845f9e441bee9, type: 3}
+  - zooName: 动物任务
+    maxZoo: 12
+    newMisson: {fileID: 21300000, guid: 10203f2b972c4e64cbd66c92ebe12575, type: 3}
+  - zooName: 动物任务
+    maxZoo: 9
+    newMisson: {fileID: 21300000, guid: c009689c0b98de54981fb5fb73b2847f, type: 3}

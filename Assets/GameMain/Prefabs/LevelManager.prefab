@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4538202837953441472
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8656401761837843064}
+  - component: {fileID: 468666201586590483}
+  m_Layer: 0
+  m_Name: LevelManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8656401761837843064
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4538202837953441472}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 826.927, y: 1512.5002, z: 8.353698}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &468666201586590483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4538202837953441472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79c92ea4b8133a0409ba1428587df735, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentDataLevel: {fileID: 11400000, guid: 7d8e4ff5d4ced9647a67771a4a62e08e, type: 2}
+  dataItemsScriptable: {fileID: 11400000, guid: 2ab1766e389f7e44e867848a8c005329, type: 2}
+  dataItemsSpecial: {fileID: 11400000, guid: 393afbba18dc39b4282f1858246a3b20, type: 2}
+  giftItemsScriptable: {fileID: 11400000, guid: 872fa2d831aee5d47a431b78ac8a71c2, type: 2}
+  timeInLevel: {fileID: 11400000, guid: 48907faac22990748b4f0e6fa5ef2d65, type: 2}
+  generalItems: {fileID: 11400000, guid: 2979366eb75a0074cb279e6a09d2037b, type: 2}
+  initLevelData: {fileID: 11400000, guid: feb7379b1ed1f1e4f93f2ea56cad4baa, type: 2}
+  dataItemsRequire: []

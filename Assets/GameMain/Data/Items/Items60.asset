@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4a14e4a9fcdc754eba6b3b7fc4d53de, type: 3}
+  m_Name: Items60
+  m_EditorClassIdentifier: 
+  items:
+  - itemGameObjects: {fileID: 2603358772959854547, guid: da0052840057b4c4fa0b4c3fdc5accca, type: 3}
+    itemIcon: {fileID: 21300000, guid: 9c490f1fc5a297c4f8996f0c8940d22c, type: 3}
+    itemName: Pengunin
+  - itemGameObjects: {fileID: 2196339510374257632, guid: b832e8e0117fb5d49b17ae6e6d21bc92, type: 3}
+    itemIcon: {fileID: 21300000, guid: 4efc2b92811069641b6059e73dcd985d, type: 3}
+    itemName: Pronghorn
+  - itemGameObjects: {fileID: 192249586228328566, guid: d1b6f6c53469dc84c9e76c7af2f06fe6, type: 3}
+    itemIcon: {fileID: 21300000, guid: a380c970aac3ff24f89a3e8535cb874f, type: 3}
+    itemName: Camel
+  - itemGameObjects: {fileID: 8930217000674128391, guid: d3c905b556f65f14da934462f1a422ab, type: 3}
+    itemIcon: {fileID: 21300000, guid: 3aeef74c2105c4a43a29c962eea0d87d, type: 3}
+    itemName: Capybara
+  - itemGameObjects: {fileID: 9008386121460072217, guid: bd57bef1cf5834940a96adf51b2eb3c0, type: 3}
+    itemIcon: {fileID: 21300000, guid: 875754fbe7b2c97429b1177bc686346a, type: 3}
+    itemName: Gazelle
+  - itemGameObjects: {fileID: 6206534486863613095, guid: 0810d01d5afa26b40be84acb5059bdfa, type: 3}
+    itemIcon: {fileID: 21300000, guid: eb4ebcc4f0bec6449a4249e35891bb4c, type: 3}
+    itemName: Ferret
+  - itemGameObjects: {fileID: 2826552927846367317, guid: 9d8ed7acd1ae2f645aeb3207273c4c43, type: 3}
+    itemIcon: {fileID: 21300000, guid: 88bf881bf420c87488e6e3d5aa8d35a4, type: 3}
+    itemName: Fox
+  - itemGameObjects: {fileID: 4586660930423504765, guid: 38e20569030d05b448adc1f2a98d2c62, type: 3}
+    itemIcon: {fileID: 21300000, guid: a380c970aac3ff24f89a3e8535cb874f, type: 3}
+    itemName: FrillNeckedLizard

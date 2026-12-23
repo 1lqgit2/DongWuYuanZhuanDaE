@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7c817b1f97860c448f90e74e8c74c6f, type: 3}
+  m_Name: IAP Data
+  m_EditorClassIdentifier: 
+  iAPData:
+    iAPItems:
+    - name: 500noadsbundle
+      bundleId: 500noads
+      valueCurrency: 500
+      valueUsd: 3.99
+      typeIAPItem: NOADS
+    - name: 500beginnersbundle
+      bundleId: 500beginners
+      valueCurrency: 500
+      valueUsd: 4.99
+      typeIAPItem: USD
+    - name: 1000extrabundle
+      bundleId: 1000extra
+      valueCurrency: 1000
+      valueUsd: 9.99
+      typeIAPItem: USD
+    - name: 2500probundle
+      bundleId: 2500pro
+      valueCurrency: 2500
+      valueUsd: 19.99
+      typeIAPItem: USD
+    - name: 5000untrabundle
+      bundleId: 5000untra
+      valueCurrency: 5000
+      valueUsd: 39.99
+      typeIAPItem: USD
+    - name: 8000legendarybundle
+      bundleId: 8000legendary
+      valueCurrency: 8000
+      valueUsd: 79.99
+      typeIAPItem: USD
